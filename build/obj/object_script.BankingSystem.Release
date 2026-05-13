@@ -1,0 +1,15 @@
+build/obj/main.o
+build/obj/Account.o
+build/obj/Transaction.o
+build/obj/LinkedList.o
+build/obj/TransactionQueue.o
+build/obj/Bank.o
+build/obj/DatabaseManager.o
+build/obj/MainWindow.o
+build/obj/LoginDialog.o
+build/obj/CustomerPages.o
+build/obj/AccountantPages.o
+build/obj/AdminPages.o
+build/obj/ManagerPages.o
+build/obj/moc_MainWindow.o
+build/obj/moc_LoginDialog.o
